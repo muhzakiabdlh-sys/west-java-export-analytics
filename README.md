@@ -4,8 +4,8 @@
 Sebagai salah satu pusat industri terbesar di Indonesia, Jawa Barat memegang peran krusial dalam menggerakkan roda ekspor nasional. Namun, potensi data ekspor yang melimpah ini sering kali terkubur dalam baris-baris tabel yang kaku dan rumit, sehingga sulit untuk melihat tren secara cepat dan efisien.
 Berangkat dari tantangan tersebut, **West Java Export Dashboard** ini dikembangkan. Dashboard interaktif ini hadir sebagai solusi modern untuk menyulap angka-angka mentah menjadi visualisasi yang intuitif, sehingga arah angin perdagangan Jawa Barat dapat dibaca secara instan dan akurat.
 
-* **Link Dashboard (Tableau Public):** [bit.ly/WestJavaExportDashboard]
-* **Dokumentasi Interaktif (Notion):** [bit.ly/Analitik-Ekspor-Jawa-Barat-Analisis-Nilai-Volume-dan-Pertumbuhan-Ekspor-2017-2025]
+* **Link Dashboard (Tableau Public):** [https://bit.ly/WestJavaExportDashboard]
+* **Dokumentasi Interaktif (Notion):** [https://bit.ly/Analitik-Ekspor-Jawa-Barat-Analisis-Nilai-Volume-dan-Pertumbuhan-Ekspor-2017-2025]
 
 ---
 
